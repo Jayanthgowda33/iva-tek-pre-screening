@@ -1,0 +1,47 @@
+TASK 4: System Thinking – Employee Time Tracking System
+
+
+Key Features:
+-------------
+- Employee login and authentication
+- Clock In and Clock Out functionality
+- Automatic calculation of working hours
+- Daily and monthly time records
+- Admin view for monitoring employee attendance
+
+
+Data Needed:
+------------
+- Employee ID
+- Employee name
+- Clock In time
+- Clock Out time
+- Total working hours
+- Date
+
+
+Basic Workflow:
+---------------
+1. Employee logs into the system
+2. Employee clicks "Clock In" to start work
+3. System records the current timestamp
+4. Employee clicks "Clock Out" at the end of work
+5. System calculates total working hours
+6. Data is stored and available for admin review
+
+
+Tools / Frameworks:
+-------------------
+Frontend:
+- React.js (simple UI and reusable components)
+
+Backend:
+- Python Flask or Node.js Express (lightweight and easy to maintain)
+
+Database:
+- MySQL or PostgreSQL (structured data storage)
+
+Reason for Tool Choice:
+-----------------------
+The selected tools are beginner-friendly, scalable, and commonly used in
+real-world applications, making them suitable for a simple time-tracking system.

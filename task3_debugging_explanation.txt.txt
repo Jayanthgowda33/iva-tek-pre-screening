@@ -1,0 +1,29 @@
+TASK 3: Debugging Scenario
+
+Broken Code:
+-------------
+def divide(a, b):
+    return a / b
+
+print(divide(10, 0))
+
+
+Issue Identified:
+----------------
+The code attempts to divide a number by zero, which causes a runtime error
+(ZeroDivisionError) and crashes the program.
+
+
+Fixed Code:
+-----------
+def divide(a, b):
+    if b == 0:
+        return "Cannot divide by zero"
+    return a / b
+
+
+Explanation of Fix:
+-------------------
+A conditional check was added to ensure that the divisor is not zero.
+If the value is zero, the function returns a safe message instead of
+executing the division, which prevents the runtime crash.
